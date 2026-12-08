@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jarrelltx.co/</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://jarrelltx.co/businesses.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://jarrelltx.co/services.html</loc>
@@ -32,4 +32,9 @@
     <loc>https://jarrelltx.co/terms.html</loc>
     <lastmod>2026-07-18</lastmod>
   </url>
+  <url><loc>https://jarrelltx.co/new-to-jarrell.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jarrelltx.co/jarrell-utilities.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jarrelltx.co/jarrell-schools.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jarrelltx.co/whats-opening-in-jarrell.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jarrelltx.co/things-to-do-in-jarrell.html</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>

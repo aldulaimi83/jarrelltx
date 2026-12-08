@@ -34,7 +34,7 @@
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     document.body.classList.toggle('menu-open', open);
   });
-  $$('a', nav).forEach(link => link.addEventListener('click', closeMenu));
+  if (nav) $$('a', nav).forEach(link => link.addEventListener('click', closeMenu));
   addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
   const updateHeader = () => header?.classList.toggle('is-scrolled', scrollY > 16);
   updateHeader();

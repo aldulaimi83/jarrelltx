@@ -1,1 +1,232 @@
-[]
+[
+  {
+    "name": "El Pitayo Mexican Kitchen",
+    "category": "Restaurants and Food",
+    "description": "Local Mexican kitchen near the old downtown, known for tacos, plates and chips and queso. Takeout available.",
+    "address": "102 N 5th St, Jarrell, TX 76537",
+    "phone": "",
+    "website": "https://elpitayo.com",
+    "maps": "https://www.google.com/maps/search/?api=1&query=El%20Pitayo%20Mexican%20Kitchen%2C%20102%20N%205th%20St%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Mexicano Grille and Bar",
+    "category": "Restaurants and Food",
+    "description": "Family-run Tex-Mex restaurant in Sonterra, opened by the León brothers and serving Jarrell for over a decade. Known for fajitas.",
+    "address": "205 Sonterra Blvd, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mexicano%20Grille%20and%20Bar%2C%20205%20Sonterra%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Taco-Tex & Micheladas",
+    "category": "Restaurants and Food",
+    "description": "Mexican breakfast and tacos on the I-35 frontage, with catering for parties and events.",
+    "address": "11720 N Interstate 35, Ste 900, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taco-Tex%20%26%20Micheladas%2C%2011720%20N%20Interstate%2035%2C%20Ste%20900%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Boba & Bowls",
+    "category": "Restaurants and Food",
+    "description": "Bubble tea, Korean-style fried chicken and Asian fusion bowls in Town Center.",
+    "address": "111 Town Center Blvd, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Boba%20%26%20Bowls%2C%20111%20Town%20Center%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Bavarian Forest Bakery and Cafe",
+    "category": "Restaurants and Food",
+    "description": "Texan-German bakery and cafe with Bavarian pastries and German-inspired desserts, located inside the gas station on I-35.",
+    "address": "12820 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Bavarian%20Forest%20Bakery%20and%20Cafe%2C%2012820%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Starbucks",
+    "category": "Restaurants and Food",
+    "description": "Coffee, tea and breakfast near Town Center.",
+    "address": "109 Slowbes Way, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Starbucks%2C%20109%20Slowbes%20Way%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Denny's",
+    "category": "Restaurants and Food",
+    "description": "Family diner open for breakfast, lunch and dinner on the I-35 frontage.",
+    "address": "11710 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Denny%27s%2C%2011710%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Golden Chick",
+    "category": "Restaurants and Food",
+    "description": "Fried chicken, tenders and family meals.",
+    "address": "11620 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Golden%20Chick%2C%2011620%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Sonic Drive-In",
+    "category": "Restaurants and Food",
+    "description": "Drive-in burgers, shakes and drinks.",
+    "address": "11600 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sonic%20Drive-In%2C%2011600%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "McDonald's",
+    "category": "Restaurants and Food",
+    "description": "Fast food breakfast, burgers and drive-thru.",
+    "address": "11640 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=McDonald%27s%2C%2011640%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Subway",
+    "category": "Restaurants and Food",
+    "description": "Made-to-order sandwiches and salads.",
+    "address": "11810 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Subway%2C%2011810%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Domino's Pizza",
+    "category": "Restaurants and Food",
+    "description": "Pizza delivery and carryout.",
+    "address": "11810 N Interstate 35, Ste B, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Domino%27s%20Pizza%2C%2011810%20N%20Interstate%2035%2C%20Ste%20B%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Brookshire Brothers",
+    "category": "Shopping",
+    "description": "Full grocery store in Jarrell Town Center with a pharmacy inside.",
+    "address": "180 Town Center Blvd, Jarrell, TX 76537",
+    "phone": "+15127466132",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brookshire%20Brothers%2C%20180%20Town%20Center%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Tractor Supply Co.",
+    "category": "Shopping",
+    "description": "Farm and ranch supplies, animal feed, pet supplies, fencing and lawn equipment.",
+    "address": "143 Town Center Blvd, Jarrell, TX 76537",
+    "phone": "",
+    "website": "https://www.tractorsupply.com/tsc/store_Jarrell-TX-76537_2202",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Tractor%20Supply%20Co.%2C%20143%20Town%20Center%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Keith Ace Hardware",
+    "category": "Shopping",
+    "description": "Locally owned Ace Hardware with tools, paint, plumbing, electrical, lawn and garden supplies.",
+    "address": "575 W FM 487, Jarrell, TX 76537",
+    "phone": "",
+    "website": "https://www.acehardware.com/store-details/19422",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Keith%20Ace%20Hardware%2C%20575%20W%20FM%20487%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "O'Reilly Auto Parts",
+    "category": "Automotive",
+    "description": "Auto parts, batteries, fluids and tools.",
+    "address": "101 Town Center Blvd, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%20Auto%20Parts%2C%20101%20Town%20Center%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Xtreme Performance and Automotive Center",
+    "category": "Automotive",
+    "description": "Local auto repair and performance shop.",
+    "address": "112 Don Currie Rd, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Xtreme%20Performance%20and%20Automotive%20Center%2C%20112%20Don%20Currie%20Rd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Sonterra Family Dental",
+    "category": "Health and Wellness",
+    "description": "General family dentistry on the I-35 frontage.",
+    "address": "11720 N Interstate 35, Unit 800, Jarrell, TX 76537",
+    "phone": "+15125981991",
+    "website": "https://www.sonterrafamilydental.com/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sonterra%20Family%20Dental%2C%2011720%20N%20Interstate%2035%2C%20Unit%20800%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Jarrell Family Dentistry",
+    "category": "Health and Wellness",
+    "description": "Family dental practice in Town Center offering cleanings, pediatric care and restorative dentistry.",
+    "address": "181 Town Center Blvd, Ste 100, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Jarrell%20Family%20Dentistry%2C%20181%20Town%20Center%20Blvd%2C%20Ste%20100%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Jarrell Dental",
+    "category": "Health and Wellness",
+    "description": "Dental practice on the I-35 frontage with online booking.",
+    "address": "11775 N Interstate 35, Jarrell, TX 76537",
+    "phone": "",
+    "website": "https://www.jarrelldental.com",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Jarrell%20Dental%2C%2011775%20N%20Interstate%2035%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Brookshire Brothers Pharmacy",
+    "category": "Health and Wellness",
+    "description": "Pharmacy inside Brookshire Brothers in Town Center.",
+    "address": "180 Town Center Blvd, Jarrell, TX 76537",
+    "phone": "+15127466132",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brookshire%20Brothers%20Pharmacy%2C%20180%20Town%20Center%20Blvd%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Keilly's Plumbing",
+    "category": "Home Services",
+    "description": "Local plumbing company serving Jarrell, Salado and the Georgetown area.",
+    "address": "240 Park Meadow Dr, Jarrell, TX 76537",
+    "phone": "",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Keilly%27s%20Plumbing%2C%20240%20Park%20Meadow%20Dr%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  },
+  {
+    "name": "Red Dog Plumbing",
+    "category": "Home Services",
+    "description": "Plumbing repairs and installation serving Williamson County. BBB accredited.",
+    "address": "Jarrell, TX 76537",
+    "phone": "+15129485309",
+    "website": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Red%20Dog%20Plumbing%2C%20Jarrell%2C%20TX%2076537",
+    "featured": false
+  }
+]
